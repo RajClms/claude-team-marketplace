@@ -1,0 +1,13 @@
+{
+  "name": "team-marketplace",
+  "owner": { "name": "Team" },
+  "description": "One-step Claude Code setup for the team",
+  "allowCrossMarketplaceDependenciesOn": ["claude-plugins-official", "ecc", "clay-plugins"],
+  "plugins": [
+    {
+      "name": "team-setup",
+      "source": "./plugins/team-setup",
+      "description": "Installs the team's plugin set and the Inspo MCP server"
+    }
+  ]
+}

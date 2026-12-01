@@ -1,0 +1,19 @@
+{
+  "name": "team-setup",
+  "version": "1.0.0",
+  "description": "Installs the team's plugin set and the Inspo MCP server",
+  "dependencies": [
+    "ecc@ecc",
+    "clay@clay-plugins",
+    "code-review@claude-plugins-official",
+    "mcp-server-dev@claude-plugins-official",
+    "figma@claude-plugins-official",
+    "frontend-design@claude-plugins-official",
+    "context7@claude-plugins-official",
+    "github@claude-plugins-official",
+    "playwright@claude-plugins-official",
+    "plugin-dev@claude-plugins-official",
+    "remember@claude-plugins-official",
+    "huggingface-skills@claude-plugins-official"
+  ]
+}
